@@ -11,6 +11,27 @@ Estou aprendendo a programar e guardo aqui os meus exercícios.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+## 🤖 Inteligência Artificial & Automação
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+**🧠 Modelos de linguagem**
+
+- Engenharia de Prompts (Prompt Engineering)
+- Utilização de modelos LLM: ChatGPT, Google Gemini e Claude
+
+**⚙️ Soluções e automação**
+
+- Criação de soluções utilizando IA
+- Automação de tarefas com Inteligência Artificial
+
+**💡 Desenvolvimento com IA**
+
+- Desenvolvimento de aplicações com integração de IA
+- Utilização de IA para auxiliar no desenvolvimento de software
+
 ## 🚀 Alguns dos meus exercícios
 
 | Programa | O que faz | Linguagem |
